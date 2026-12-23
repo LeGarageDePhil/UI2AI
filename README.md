@@ -1,2 +1,2 @@
 # UI2AI
-Concepteur de Logiciel Par IA
+Concepteur de Logiciel par IA
